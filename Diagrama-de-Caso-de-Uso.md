@@ -1,1 +1,3 @@
+> Este diagrama representa as interações entre os atores externos (Operador, PCP, Caminhão e Segurança) e o sistema da linha de produção. Cada ator executa casos de uso específicos, como iniciar a produção, monitorar os equipamentos ou liberar caminhões para coleta. Ele fornece uma visão de alto nível das funcionalidades esperadas do sistema.
+
 ![image](https://github.com/user-attachments/assets/186a6128-0ec1-4de0-92a4-fef677e79aee)
